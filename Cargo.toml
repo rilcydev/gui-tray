@@ -28,7 +28,7 @@ pollster = "0.4"
 # applications onto a snapshot their `gpui::App` was not compiled against.
 # Kept in `[workspace.dependencies]` so the host pin checker keeps finding
 # `gpui-kit-backend` in this manifest.
-gpui-kit-backend = { package = "gpui-pre", version = "=0.3.15", default-features = false }
+gpui-kit-backend = { package = "gpui", version = "=0.3.0", default-features = false }
 gpui-fast-backend = { package = "gpui-fast", version = "0.1.20", default-features = false }
 
 ksni = { version = "0.3", default-features = false, features = ["async-io"] }
